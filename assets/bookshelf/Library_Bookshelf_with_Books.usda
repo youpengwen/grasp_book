@@ -1,0 +1,4777 @@
+#usda 1.0
+(
+    defaultPrim = "Scene"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Scene"
+{
+    def Xform "Bookshelf" (
+        prepend references = @./Library_Bookshelf.usda@
+    )
+    {
+    }
+    def Scope "Books"
+    {
+
+        def Xform "Book_01" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 01 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.46, -0.075, 0.82)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_01/Contact>
+            }
+        }
+
+        def Xform "Book_02" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 02 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.449, -0.05575, 0.83925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_02/Contact>
+            }
+        }
+
+        def Xform "Book_03" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 03 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.4188, -0.03655, 0.85845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_03/Contact>
+            }
+        }
+
+        def Xform "Book_04" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 04 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3693, -0.07115, 0.82385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_04/Contact>
+            }
+        }
+
+        def Xform "Book_05" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 05 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.3545, -0.0519, 0.8431)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_05/Contact>
+            }
+        }
+
+        def Xform "Book_06" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 06 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.46, -0.0327, 1.1723)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_06/Contact>
+            }
+        }
+
+        def Xform "Book_07" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 07 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.4067, -0.0673, 1.1377)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_07/Contact>
+            }
+        }
+
+        def Xform "Book_08" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 08 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.388, -0.0481, 1.1569)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_08/Contact>
+            }
+        }
+
+        def Xform "Book_09" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 09 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.3501, -0.02885, 1.17615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_09/Contact>
+            }
+        }
+
+        def Xform "Book_10" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 10 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.46, -0.06345, 1.45155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_10/Contact>
+            }
+        }
+
+        def Xform "Book_11" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 11 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.4375, -0.04425, 1.47075)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0987394958, 1.2286585366, 2.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.715
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2432
+                float physics:staticFriction = 0.2597
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_11/Contact>
+            }
+        }
+
+        def Xform "Book_12" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 12 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.3957, -0.025, 1.49)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_12/Contact>
+            }
+        }
+
+        def Xform "Book_13" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 13 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3347, -0.0596, 1.4554)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_13/Contact>
+            }
+        }
+
+        def Xform "Book_14" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 14 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.3083, -0.0404, 1.4746)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.131092437, 1.2756097561, 2.6235294118)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.892
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2479
+                float physics:staticFriction = 0.2652
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_14/Contact>
+            }
+        }
+
+        def Xform "Book_15" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 15 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.46, -0.0596, 0.2154)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_15/Contact>
+            }
+        }
+
+        def Xform "Book_16" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 16 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.4336, -0.0519, 0.2231)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_16/Contact>
+            }
+        }
+
+        def Xform "Book_17" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 17 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.3995, -0.0404, 0.2346)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.131092437, 1.2756097561, 2.6235294118)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.892
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2479
+                float physics:staticFriction = 0.2652
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_17/Contact>
+            }
+        }
+
+        def Xform "Book_18" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 18 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.3539, -0.05575, 0.21925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_18/Contact>
+            }
+        }
+
+        def Xform "Book_19" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 19 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3237, -0.075, 0.2)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_19/Contact>
+            }
+        }
+
+        def Xform "Book_20" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 20 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3127, -0.06345, 0.21155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_20/Contact>
+            }
+        }
+
+        def Xform "Book_21" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 21 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.2902, -0.0519, 0.2231)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_21/Contact>
+            }
+        }
+
+        def Xform "Book_22" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 22 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2561, -0.0673, 0.2077)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_22/Contact>
+            }
+        }
+
+        def Xform "Book_23" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 23 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2374, -0.0673, 0.2077)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_23/Contact>
+            }
+        }
+
+        def Xform "Book_24" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 24 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.2187, -0.02885, 0.24615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_24/Contact>
+            }
+        }
+
+        def Xform "Book_25" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 25 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.1615, -0.0327, 0.2423)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_25/Contact>
+            }
+        }
+
+        def Xform "Book_26" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 26 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.1082, -0.03655, 0.23845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_26/Contact>
+            }
+        }
+
+        def Xform "Book_27" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 27 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.0587, -0.025, 0.25)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_27/Contact>
+            }
+        }
+
+        def Xform "Book_28" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 28 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0023, -0.07115, 0.20385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_28/Contact>
+            }
+        }
+
+        def Xform "Book_29" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 29 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.0171, -0.0519, 0.2231)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_29/Contact>
+            }
+        }
+
+        def Xform "Book_30" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 30 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.0512, -0.0481, 0.2269)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_30/Contact>
+            }
+        }
+
+        def Xform "Book_31" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 31 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0891, -0.075, 0.2)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_31/Contact>
+            }
+        }
+
+        def Xform "Book_32" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 32 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1001, -0.07115, 0.20385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_32/Contact>
+            }
+        }
+
+        def Xform "Book_33" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 33 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1149, -0.06345, 0.21155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_33/Contact>
+            }
+        }
+
+        def Xform "Book_34" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 34 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.1374, -0.0481, 0.2269)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_34/Contact>
+            }
+        }
+
+        def Xform "Book_35" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 35 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1753, -0.075, 0.2)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_35/Contact>
+            }
+        }
+
+        def Xform "Book_36" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 36 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.1863, -0.05575, 0.21925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_36/Contact>
+            }
+        }
+
+        def Xform "Book_37" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 37 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.2165, -0.05575, 0.21925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_37/Contact>
+            }
+        }
+
+        def Xform "Book_38" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 38 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.2467, -0.025, 0.25)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_38/Contact>
+            }
+        }
+
+        def Xform "Book_39" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 39 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.3077, -0.0481, 0.2269)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_39/Contact>
+            }
+        }
+
+        def Xform "Book_40" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 40 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3456, -0.0673, 0.2077)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_40/Contact>
+            }
+        }
+
+        def Xform "Book_41" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 41 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3643, -0.075, 0.2)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_41/Contact>
+            }
+        }
+
+        def Xform "Book_42" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 42 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.3753, -0.02885, 0.24615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_42/Contact>
+            }
+        }
+
+        def Xform "Book_43" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 43 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.4325, -0.06345, 0.21155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_43/Contact>
+            }
+        }
+
+        def Xform "Book_44" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 44 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.3204, -0.0327, 0.8623)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_44/Contact>
+            }
+        }
+
+        def Xform "Book_45" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 45 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2671, -0.0596, 0.8354)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_45/Contact>
+            }
+        }
+
+        def Xform "Book_46" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 46 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2407, -0.075, 0.82)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_46/Contact>
+            }
+        }
+
+        def Xform "Book_47" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 47 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2297, -0.07115, 0.82385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_47/Contact>
+            }
+        }
+
+        def Xform "Book_48" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 48 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2149, -0.0596, 0.8354)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_48/Contact>
+            }
+        }
+
+        def Xform "Book_49" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 49 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1885, -0.075, 0.82)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_49/Contact>
+            }
+        }
+
+        def Xform "Book_50" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 50 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1775, -0.06345, 0.83155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_50/Contact>
+            }
+        }
+
+        def Xform "Book_51" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 51 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.155, -0.0327, 0.8623)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_51/Contact>
+            }
+        }
+
+        def Xform "Book_52" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 52 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.1017, -0.04425, 0.85075)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0987394958, 1.2286585366, 2.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.715
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2432
+                float physics:staticFriction = 0.2597
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_52/Contact>
+            }
+        }
+
+        def Xform "Book_53" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 53 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.0599, -0.03655, 0.85845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_53/Contact>
+            }
+        }
+
+        def Xform "Book_54" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 54 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0104, -0.06345, 0.83155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_54/Contact>
+            }
+        }
+
+        def Xform "Book_55" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 55 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0121, -0.07115, 0.82385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_55/Contact>
+            }
+        }
+
+        def Xform "Book_56" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 56 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.0269, -0.025, 0.87)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_56/Contact>
+            }
+        }
+
+        def Xform "Book_57" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 57 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.0879, -0.0327, 0.8623)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_57/Contact>
+            }
+        }
+
+        def Xform "Book_58" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 58 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1412, -0.06345, 0.83155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_58/Contact>
+            }
+        }
+
+        def Xform "Book_59" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 59 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1637, -0.0596, 0.8354)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_59/Contact>
+            }
+        }
+
+        def Xform "Book_60" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 60 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.1901, -0.0404, 0.8546)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.131092437, 1.2756097561, 2.6235294118)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.892
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2479
+                float physics:staticFriction = 0.2652
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_60/Contact>
+            }
+        }
+
+        def Xform "Book_61" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 61 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.2357, -0.0327, 0.8623)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_61/Contact>
+            }
+        }
+
+        def Xform "Book_62" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 62 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.289, -0.06345, 0.83155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_62/Contact>
+            }
+        }
+
+        def Xform "Book_63" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 63 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.3115, -0.0519, 0.8431)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_63/Contact>
+            }
+        }
+
+        def Xform "Book_64" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 64 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.3456, -0.04425, 0.85075)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0987394958, 1.2286585366, 2.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.715
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2432
+                float physics:staticFriction = 0.2597
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_64/Contact>
+            }
+        }
+
+        def Xform "Book_65" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 65 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.3874, -0.0327, 0.8623)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_65/Contact>
+            }
+        }
+
+        def Xform "Book_66" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 66 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.4407, -0.0673, 0.8277)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_66/Contact>
+            }
+        }
+
+        def Xform "Book_67" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 67 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.2929, -0.05575, 1.14925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_67/Contact>
+            }
+        }
+
+        def Xform "Book_68" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 68 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.2627, -0.0404, 1.1646)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.131092437, 1.2756097561, 2.6235294118)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.892
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2479
+                float physics:staticFriction = 0.2652
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_68/Contact>
+            }
+        }
+
+        def Xform "Book_69" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 69 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.2171, -0.0481, 1.1569)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_69/Contact>
+            }
+        }
+
+        def Xform "Book_70" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 70 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.1792, -0.03655, 1.16845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_70/Contact>
+            }
+        }
+
+        def Xform "Book_71" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 71 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.1297, -0.025, 1.18)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_71/Contact>
+            }
+        }
+
+        def Xform "Book_72" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 72 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.0687, -0.0481, 1.1569)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_72/Contact>
+            }
+        }
+
+        def Xform "Book_73" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 73 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0308, -0.06345, 1.14155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_73/Contact>
+            }
+        }
+
+        def Xform "Book_74" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 74 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0083, -0.0596, 1.1454)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_74/Contact>
+            }
+        }
+
+        def Xform "Book_75" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 75 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.0181, -0.0481, 1.1569)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_75/Contact>
+            }
+        }
+
+        def Xform "Book_76" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 76 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.056, -0.04425, 1.16075)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0987394958, 1.2286585366, 2.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.715
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2432
+                float physics:staticFriction = 0.2597
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_76/Contact>
+            }
+        }
+
+        def Xform "Book_77" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 77 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.0978, -0.04425, 1.16075)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0987394958, 1.2286585366, 2.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.715
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2432
+                float physics:staticFriction = 0.2597
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_77/Contact>
+            }
+        }
+
+        def Xform "Book_78" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 78 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.1396, -0.03655, 1.16845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_78/Contact>
+            }
+        }
+
+        def Xform "Book_79" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 79 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.1891, -0.03655, 1.16845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_79/Contact>
+            }
+        }
+
+        def Xform "Book_80" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 80 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.2386, -0.0596, 1.1454)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_80/Contact>
+            }
+        }
+
+        def Xform "Book_81" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 81 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.265, -0.03655, 1.16845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_81/Contact>
+            }
+        }
+
+        def Xform "Book_82" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 82 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.3145, -0.02885, 1.17615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_82/Contact>
+            }
+        }
+
+        def Xform "Book_83" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 83 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.3717, -0.0327, 1.1723)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_83/Contact>
+            }
+        }
+
+        def Xform "Book_84" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 84 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.425, -0.06345, 1.14155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_84/Contact>
+            }
+        }
+
+        def Xform "Book_85" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 85 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.4475, -0.075, 1.13)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_85/Contact>
+            }
+        }
+
+        def Xform "Book_86" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 86 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2627, -0.06345, 1.45155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_86/Contact>
+            }
+        }
+
+        def Xform "Book_87" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 87 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.2402, -0.05575, 1.45925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_87/Contact>
+            }
+        }
+
+        def Xform "Book_88" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 88 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.21, -0.05575, 1.45925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_88/Contact>
+            }
+        }
+
+        def Xform "Book_89" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 89 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.1798, -0.05575, 1.45925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_89/Contact>
+            }
+        }
+
+        def Xform "Book_90" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 90 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1496, -0.0673, 1.4477)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_90/Contact>
+            }
+        }
+
+        def Xform "Book_91" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 91 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1309, -0.075, 1.44)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_91/Contact>
+            }
+        }
+
+        def Xform "Book_92" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 92 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1199, -0.06345, 1.45155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_92/Contact>
+            }
+        }
+
+        def Xform "Book_93" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 93 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.0974, -0.0519, 1.4631)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_93/Contact>
+            }
+        }
+
+        def Xform "Book_94" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 94 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0633, -0.06345, 1.45155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_94/Contact>
+            }
+        }
+
+        def Xform "Book_95" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 95 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.0408, -0.0519, 1.4631)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_95/Contact>
+            }
+        }
+
+        def Xform "Book_96" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 96 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.0067, -0.0404, 1.4746)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.131092437, 1.2756097561, 2.6235294118)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.892
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2479
+                float physics:staticFriction = 0.2652
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_96/Contact>
+            }
+        }
+
+        def Xform "Book_97" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 97 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0389, -0.06345, 1.45155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_97/Contact>
+            }
+        }
+
+        def Xform "Book_98" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 98 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.0614, -0.0327, 1.4823)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_98/Contact>
+            }
+        }
+
+        def Xform "Book_99" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 99 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.1147, -0.05575, 1.45925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_99/Contact>
+            }
+        }
+
+        def Xform "Book_100" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 100 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.1449, -0.0327, 1.4823)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_100/Contact>
+            }
+        }
+
+        def Xform "Book_101" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 101 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.1982, -0.0519, 1.4631)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_101/Contact>
+            }
+        }
+
+        def Xform "Book_102" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 102 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.2323, -0.02885, 1.48615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_102/Contact>
+            }
+        }
+
+        def Xform "Book_103" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 103 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.2895, -0.0519, 1.4631)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_103/Contact>
+            }
+        }
+
+        def Xform "Book_104" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 104 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3236, -0.0596, 1.4554)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_104/Contact>
+            }
+        }
+
+        def Xform "Book_105" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 105 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.35, -0.0481, 1.4669)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_105/Contact>
+            }
+        }
+
+        def Xform "Book_106" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 106 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.3879, -0.02885, 1.48615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_106/Contact>
+            }
+        }
+
+        def Xform "Book_107" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 107 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.4451, -0.075, 1.44)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_107/Contact>
+            }
+        }
+
+        def Xform "Book_108" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 108 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.46, -0.0519, 1.7731)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0344537815, 1.1353658537, 1.9470588235)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.362
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2336
+                float physics:staticFriction = 0.2488
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_108/Contact>
+            }
+        }
+
+        def Xform "Book_109" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 109 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.4259, -0.03655, 1.78845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_109/Contact>
+            }
+        }
+
+        def Xform "Book_110" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 110 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.3764, -0.05575, 1.76925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_110/Contact>
+            }
+        }
+
+        def Xform "Book_111" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 111 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3462, -0.06345, 1.76155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_111/Contact>
+            }
+        }
+
+        def Xform "Book_112" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 112 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3237, -0.0596, 1.7654)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_112/Contact>
+            }
+        }
+
+        def Xform "Book_113" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 113 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.2973, -0.05575, 1.76925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_113/Contact>
+            }
+        }
+
+        def Xform "Book_114" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 114 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.2671, -0.025, 1.8)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_114/Contact>
+            }
+        }
+
+        def Xform "Book_115" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 115 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2061, -0.0596, 1.7654)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_115/Contact>
+            }
+        }
+
+        def Xform "Book_116" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 116 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.1797, -0.0404, 1.7846)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.131092437, 1.2756097561, 2.6235294118)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.892
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2479
+                float physics:staticFriction = 0.2652
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_116/Contact>
+            }
+        }
+
+        def Xform "Book_117" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 117 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (-0.1341, -0.0481, 1.7769)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_117/Contact>
+            }
+        }
+
+        def Xform "Book_118" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 118 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0962, -0.07115, 1.75385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_118/Contact>
+            }
+        }
+
+        def Xform "Book_119" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 119 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.0814, -0.0327, 1.7923)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2162393162, 1.3058139535, 2.4904761905)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.246
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2575
+                float physics:staticFriction = 0.2761
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_119/Contact>
+            }
+        }
+
+        def Xform "Book_120" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 120 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (-0.0281, -0.02885, 1.79615)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2491452991, 1.3505813953, 2.6761904762)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.423
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2622
+                float physics:staticFriction = 0.2815
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_120/Contact>
+            }
+        }
+
+        def Xform "Book_121" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 121 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.0291, -0.03655, 1.78845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_121/Contact>
+            }
+        }
+
+        def Xform "Book_122" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 122 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.0786, -0.025, 1.8)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.2820512821, 1.3953488372, 2.8571428571)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.6
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.267
+                float physics:staticFriction = 0.287
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_122/Contact>
+            }
+        }
+
+        def Xform "Book_123" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 123 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1396, -0.06345, 1.76155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_123/Contact>
+            }
+        }
+
+        def Xform "Book_124" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 124 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.1621, -0.05575, 1.76925)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0021008403, 1.0884146341, 1.7176470588)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.185
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2288
+                float physics:staticFriction = 0.2433
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_124/Contact>
+            }
+        }
+
+        def Xform "Book_125" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 125 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1923, -0.0673, 1.7577)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_125/Contact>
+            }
+        }
+
+        def Xform "Book_126" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 126 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.211, -0.03655, 1.78845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_126/Contact>
+            }
+        }
+
+        def Xform "Book_127" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 127 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.2605, -0.0481, 1.7769)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0663865546, 1.1817073171, 2.1705882353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.538
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2384
+                float physics:staticFriction = 0.2542
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_127/Contact>
+            }
+        }
+
+        def Xform "Book_128" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 128 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.2984, -0.075, 1.75)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_128/Contact>
+            }
+        }
+
+        def Xform "Book_129" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 129 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3094, -0.075, 1.75)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_129/Contact>
+            }
+        }
+
+        def Xform "Book_130" (
+            prepend references = @../cart/Book_Dark.usda@
+            displayName = "Book 130 (Dark)"
+        )
+        {
+            double3 xformOp:translate = (0.3204, -0.04425, 1.78075)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.0987394958, 1.2286585366, 2.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.715
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2432
+                float physics:staticFriction = 0.2597
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_130/Contact>
+            }
+        }
+
+        def Xform "Book_131" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 131 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3622, -0.0673, 1.7577)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_131/Contact>
+            }
+        }
+
+        def Xform "Book_132" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 132 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3809, -0.0673, 1.7577)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_132/Contact>
+            }
+        }
+
+        def Xform "Book_133" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 133 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3996, -0.075, 1.75)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_133/Contact>
+            }
+        }
+
+        def Xform "Book_134" (
+            prepend references = @../cart/Book_Yellow.usda@
+            displayName = "Book 134 (Yellow)"
+        )
+        {
+            double3 xformOp:translate = (0.4106, -0.03655, 1.78845)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (1.1833333333, 1.2610465116, 2.3095238095)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 2.069
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2527
+                float physics:staticFriction = 0.2706
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_134/Contact>
+            }
+        }
+
+        def Xform "Book_135" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 135 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.46, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_135/Contact>
+            }
+        }
+
+        def Xform "Book_136" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 136 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.4452, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_136/Contact>
+            }
+        }
+
+        def Xform "Book_137" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 137 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.4342, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_137/Contact>
+            }
+        }
+
+        def Xform "Book_138" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 138 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.4194, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_138/Contact>
+            }
+        }
+
+        def Xform "Book_139" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 139 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.4084, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_139/Contact>
+            }
+        }
+
+        def Xform "Book_140" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 140 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.382, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_140/Contact>
+            }
+        }
+
+        def Xform "Book_141" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 141 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3595, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_141/Contact>
+            }
+        }
+
+        def Xform "Book_142" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 142 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3485, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_142/Contact>
+            }
+        }
+
+        def Xform "Book_143" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 143 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3298, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_143/Contact>
+            }
+        }
+
+        def Xform "Book_144" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 144 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.3188, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_144/Contact>
+            }
+        }
+
+        def Xform "Book_145" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 145 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2963, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_145/Contact>
+            }
+        }
+
+        def Xform "Book_146" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 146 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2738, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_146/Contact>
+            }
+        }
+
+        def Xform "Book_147" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 147 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.259, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_147/Contact>
+            }
+        }
+
+        def Xform "Book_148" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 148 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.248, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_148/Contact>
+            }
+        }
+
+        def Xform "Book_149" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 149 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.237, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_149/Contact>
+            }
+        }
+
+        def Xform "Book_150" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 150 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.2183, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_150/Contact>
+            }
+        }
+
+        def Xform "Book_151" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 151 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1958, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_151/Contact>
+            }
+        }
+
+        def Xform "Book_152" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 152 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1694, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_152/Contact>
+            }
+        }
+
+        def Xform "Book_153" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 153 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1546, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_153/Contact>
+            }
+        }
+
+        def Xform "Book_154" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 154 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1321, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_154/Contact>
+            }
+        }
+
+        def Xform "Book_155" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 155 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.1134, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_155/Contact>
+            }
+        }
+
+        def Xform "Book_156" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 156 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0986, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_156/Contact>
+            }
+        }
+
+        def Xform "Book_157" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 157 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0876, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_157/Contact>
+            }
+        }
+
+        def Xform "Book_158" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 158 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0766, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_158/Contact>
+            }
+        }
+
+        def Xform "Book_159" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 159 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0502, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_159/Contact>
+            }
+        }
+
+        def Xform "Book_160" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 160 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.0238, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_160/Contact>
+            }
+        }
+
+        def Xform "Book_161" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 161 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (-0.009, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_161/Contact>
+            }
+        }
+
+        def Xform "Book_162" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 162 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0174, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_162/Contact>
+            }
+        }
+
+        def Xform "Book_163" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 163 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0438, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_163/Contact>
+            }
+        }
+
+        def Xform "Book_164" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 164 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0586, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_164/Contact>
+            }
+        }
+
+        def Xform "Book_165" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 165 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0773, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_165/Contact>
+            }
+        }
+
+        def Xform "Book_166" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 166 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.0883, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_166/Contact>
+            }
+        }
+
+        def Xform "Book_167" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 167 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1108, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_167/Contact>
+            }
+        }
+
+        def Xform "Book_168" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 168 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1256, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_168/Contact>
+            }
+        }
+
+        def Xform "Book_169" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 169 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1366, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_169/Contact>
+            }
+        }
+
+        def Xform "Book_170" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 170 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1591, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_170/Contact>
+            }
+        }
+
+        def Xform "Book_171" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 171 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.1778, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_171/Contact>
+            }
+        }
+
+        def Xform "Book_172" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 172 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.2003, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_172/Contact>
+            }
+        }
+
+        def Xform "Book_173" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 173 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.2151, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_173/Contact>
+            }
+        }
+
+        def Xform "Book_174" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 174 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.2415, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_174/Contact>
+            }
+        }
+
+        def Xform "Book_175" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 175 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.264, -0.075, 2.06)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.7782101167, 0.7567567568, 0.5263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.3
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.205
+                float physics:staticFriction = 0.216
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_175/Contact>
+            }
+        }
+
+        def Xform "Book_176" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 176 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.275, -0.07115, 2.06385)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8081712062, 0.7983783784, 0.7263157895)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.477
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2098
+                float physics:staticFriction = 0.2215
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_176/Contact>
+            }
+        }
+
+        def Xform "Book_177" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 177 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.2898, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_177/Contact>
+            }
+        }
+
+        def Xform "Book_178" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 178 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3162, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_178/Contact>
+            }
+        }
+
+        def Xform "Book_179" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 179 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3349, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_179/Contact>
+            }
+        }
+
+        def Xform "Book_180" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 180 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3574, -0.06345, 2.07155)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8680933852, 0.8816216216, 1.1315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.831
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2193
+                float physics:staticFriction = 0.2324
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_180/Contact>
+            }
+        }
+
+        def Xform "Book_181" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 181 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3799, -0.0673, 2.0677)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8381322957, 0.84, 0.9315789474)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 0.654
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2145
+                float physics:staticFriction = 0.2269
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_181/Contact>
+            }
+        }
+
+        def Xform "Book_182" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 182 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.3986, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_182/Contact>
+            }
+        }
+
+        def Xform "Book_183" (
+            prepend references = @../cart/Book_Blue.usda@
+            displayName = "Book 183 (Blue)"
+        )
+        {
+            double3 xformOp:translate = (0.425, -0.0596, 2.0754)
+            quatd xformOp:orient = (0, 0.7071067811865476, 0, 0.7071067811865476)
+            double3 xformOp:scale = (0.8980544747, 0.9232432432, 1.3368421053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            float physics:mass = 1.008
+
+            def Material "Contact" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.2241
+                float physics:staticFriction = 0.2378
+            }
+            over "BoxCollider" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding:physics = </Scene/Books/Book_183/Contact>
+            }
+        }
+    }
+}
