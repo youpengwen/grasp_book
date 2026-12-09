@@ -1,0 +1,88 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "Physics"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    def Cube "Floor" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.48514995, 0.43965718)]
+        double size = 1
+        float3 xformOp:scale = (3, 3, 0.04)
+        double3 xformOp:translate = (0, 0, -0.02)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "Cart" (
+        prepend references = @./Library_Cart.usda@
+    )
+    {
+    }
+
+    def Xform "Books"
+    {
+        def Xform "Blue" (
+            prepend references = @./Book_Blue.usda@
+        )
+        {
+            float xformOp:rotateZ = 6.0629177
+            double3 xformOp:translate = (-0.07859364154844543, 0.09244277626454361, 0.8503)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+        }
+
+        def Xform "Yellow" (
+            prepend references = @./Book_Yellow.usda@
+        )
+        {
+            float xformOp:rotateZ = 6.0629177
+            double3 xformOp:translate = (-0.08470238887810067, 0.09215323392035703, 0.86945)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+        }
+
+        def Xform "Dark" (
+            prepend references = @./Book_Dark.usda@
+        )
+        {
+            float xformOp:rotateZ = 6.0629177
+            double3 xformOp:translate = (-0.08105857174608452, 0.09141503846701068, 0.8906)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+        }
+    }
+
+    def Camera "Overview"
+    {
+        float2 clippingRange = (0.01, 25)
+        float focalLength = 38
+        matrix4d xformOp:transform = ( (-0.7813333960300601, 0.6241138712191335, 0, 0), (-0.22950221522072062, -0.28731575035265783, 0.9299346174909671, 0), (0.5803850941029716, 0.7265889727701322, 0.3677249069507378, -0), (1.2999999999999998, 1.65, 1.3600000000000003, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def SphereLight "Key"
+    {
+        float inputs:intensity = 2200
+        float inputs:radius = 0.55
+        double3 xformOp:translate = (1.1, 0.9, 2.1)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def SphereLight "Fill"
+    {
+        float inputs:intensity = 1100
+        float inputs:radius = 0.55
+        double3 xformOp:translate = (-1.2, -0.6, 1.7)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+

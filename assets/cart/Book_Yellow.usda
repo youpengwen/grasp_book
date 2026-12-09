@@ -1,0 +1,172 @@
+#usda 1.0
+(
+    defaultPrim = "Book"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Book" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    customData = {
+        string source = "Observed spine texture, fitted footprint, estimated hidden cover"
+    }
+    displayName = "Yellow book"
+)
+{
+    float physics:mass = 0.4
+
+    def Cube "Pages"
+    {
+        color3f[] primvars:displayColor = [(0.5394795, 0.39675522, 0.17144111)]
+        double size = 1
+        float3 xformOp:scale = (0.231, 0.168, 0.0182)
+        double3 xformOp:translate = (0, -0.0008, 0.0105)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "BackCover"
+    {
+        color3f[] primvars:displayColor = [(0.42326766, 0.2704978, 0.08650046)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.172, 0.0014)
+        double3 xformOp:translate = (0, 0, 0.0007)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "FrontCover"
+    {
+        color3f[] primvars:displayColor = [(0.42326766, 0.2704978, 0.08650046)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.172, 0.0014)
+        double3 xformOp:translate = (0, 0, 0.020300000000000002)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Spine"
+    {
+        color3f[] primvars:displayColor = [(0.42326766, 0.2704978, 0.08650046)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.0014, 0.021)
+        double3 xformOp:translate = (0, 0.08529999999999999, 0.0105)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def "Looks"
+    {
+        def Material "PhotoSpine"
+        {
+            token outputs:surface.connect = </Book/Looks/PhotoSpine/Preview.outputs:surface>
+
+            def Shader "Preview"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </Book/Looks/PhotoSpine/Texture.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                string inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Texture"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./textures/spine_yellow.jpg@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </Book/Looks/PhotoSpine/UV.outputs:result>
+                token inputs:wrapS = "clamp"
+                token inputs:wrapT = "clamp"
+                float3 outputs:rgb
+            }
+        }
+    }
+
+    def Mesh "SpinePhoto" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        uniform bool doubleSided = 1
+        int[] faceVertexCounts = [4]
+        int[] faceVertexIndices = [0, 1, 2, 3]
+        rel material:binding = </Book/Looks/PhotoSpine>
+        point3f[] points = [(0.117, 0.0861, 0), (-0.117, 0.0861, 0), (-0.117, 0.0861, 0.021), (0.117, 0.0861, 0.021)]
+        color3f[] primvars:displayColor = [(0.42326766, 0.2704978, 0.08650046)]
+        texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+            interpolation = "faceVarying"
+        )
+        uniform token subdivisionScheme = "none"
+    }
+
+    def Cube "PageEdge_01"
+    {
+        color3f[] primvars:displayColor = [(0.43965718, 0.31398872, 0.122138776)]
+        double size = 1
+        float3 xformOp:scale = (0.23, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08403999999999999, 0.00483)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_02"
+    {
+        color3f[] primvars:displayColor = [(0.43965718, 0.31398872, 0.122138776)]
+        double size = 1
+        float3 xformOp:scale = (0.23, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08403999999999999, 0.007140000000000001)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_03"
+    {
+        color3f[] primvars:displayColor = [(0.43965718, 0.31398872, 0.122138776)]
+        double size = 1
+        float3 xformOp:scale = (0.23, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08403999999999999, 0.00945)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_04"
+    {
+        color3f[] primvars:displayColor = [(0.43965718, 0.31398872, 0.122138776)]
+        double size = 1
+        float3 xformOp:scale = (0.23, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08403999999999999, 0.010920000000000001)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_05"
+    {
+        color3f[] primvars:displayColor = [(0.43965718, 0.31398872, 0.122138776)]
+        double size = 1
+        float3 xformOp:scale = (0.23, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08403999999999999, 0.01344)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_06"
+    {
+        color3f[] primvars:displayColor = [(0.43965718, 0.31398872, 0.122138776)]
+        double size = 1
+        float3 xformOp:scale = (0.23, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08403999999999999, 0.01533)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "BoxCollider" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        uniform token purpose = "guide"
+        double size = 1
+        token visibility = "invisible"
+        float3 xformOp:scale = (0.234, 0.172, 0.021)
+        double3 xformOp:translate = (0, 0, 0.0105)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
+

@@ -1,0 +1,172 @@
+#usda 1.0
+(
+    defaultPrim = "Book"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Book" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    customData = {
+        string source = "Observed spine texture, fitted footprint, estimated hidden cover"
+    }
+    displayName = "Dark book"
+)
+{
+    float physics:mass = 0.33
+
+    def Cube "Pages"
+    {
+        color3f[] primvars:displayColor = [(0.61049557, 0.57112485, 0.4286905)]
+        double size = 1
+        float3 xformOp:scale = (0.235, 0.16, 0.0142)
+        double3 xformOp:translate = (0, -0.0008, 0.0085)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "BackCover"
+    {
+        color3f[] primvars:displayColor = [(0.05780543, 0.045186203, 0.038204372)]
+        double size = 1
+        float3 xformOp:scale = (0.238, 0.164, 0.0014)
+        double3 xformOp:translate = (0, 0, 0.0007)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "FrontCover"
+    {
+        color3f[] primvars:displayColor = [(0.05780543, 0.045186203, 0.038204372)]
+        double size = 1
+        float3 xformOp:scale = (0.238, 0.164, 0.0014)
+        double3 xformOp:translate = (0, 0, 0.016300000000000002)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Spine"
+    {
+        color3f[] primvars:displayColor = [(0.05780543, 0.045186203, 0.038204372)]
+        double size = 1
+        float3 xformOp:scale = (0.238, 0.0014, 0.017)
+        double3 xformOp:translate = (0, 0.0813, 0.0085)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def "Looks"
+    {
+        def Material "PhotoSpine"
+        {
+            token outputs:surface.connect = </Book/Looks/PhotoSpine/Preview.outputs:surface>
+
+            def Shader "Preview"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </Book/Looks/PhotoSpine/Texture.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                string inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Texture"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./textures/spine_dark.jpg@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </Book/Looks/PhotoSpine/UV.outputs:result>
+                token inputs:wrapS = "clamp"
+                token inputs:wrapT = "clamp"
+                float3 outputs:rgb
+            }
+        }
+    }
+
+    def Mesh "SpinePhoto" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        uniform bool doubleSided = 1
+        int[] faceVertexCounts = [4]
+        int[] faceVertexIndices = [0, 1, 2, 3]
+        rel material:binding = </Book/Looks/PhotoSpine>
+        point3f[] points = [(0.119, 0.0821, 0), (-0.119, 0.0821, 0), (-0.119, 0.0821, 0.017), (0.119, 0.0821, 0.017)]
+        color3f[] primvars:displayColor = [(0.05780543, 0.045186203, 0.038204372)]
+        texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+            interpolation = "faceVarying"
+        )
+        uniform token subdivisionScheme = "none"
+    }
+
+    def Cube "PageEdge_01"
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.4677838, 0.34191442)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08004, 0.00391)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_02"
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.4677838, 0.34191442)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08004, 0.00578)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_03"
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.4677838, 0.34191442)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08004, 0.0076500000000000005)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_04"
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.4677838, 0.34191442)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08004, 0.00884)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_05"
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.4677838, 0.34191442)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08004, 0.01088)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PageEdge_06"
+    {
+        color3f[] primvars:displayColor = [(0.5028865, 0.4677838, 0.34191442)]
+        double size = 1
+        float3 xformOp:scale = (0.234, 0.00008, 0.00014)
+        double3 xformOp:translate = (0, -0.08004, 0.012410000000000001)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "BoxCollider" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        uniform token purpose = "guide"
+        double size = 1
+        token visibility = "invisible"
+        float3 xformOp:scale = (0.238, 0.164, 0.017)
+        double3 xformOp:translate = (0, 0, 0.0085)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
+

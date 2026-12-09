@@ -1,0 +1,42 @@
+{
+  "stage": "Library_Cart_and_3_Books.usda",
+  "units_m": 1.0,
+  "up_axis": "Z",
+  "cart_extents_m": [
+    0.77,
+    0.43,
+    1.07
+  ],
+  "top_shelf_m": 0.85,
+  "handle_section_m": 0.025,
+  "body_board_length_m": 0.72,
+  "wheel_diameter_m": 0.1,
+  "books_bottom_up": [
+    "Blue",
+    "Yellow",
+    "Dark"
+  ],
+  "book_z_ranges_m": [
+    [
+      0.8503,
+      0.8693
+    ],
+    [
+      0.86945,
+      0.89045
+    ],
+    [
+      0.8906,
+      0.9076
+    ]
+  ],
+  "textures_resolved": [
+    "shelf_paint.jpg",
+    "spine_blue.jpg",
+    "spine_dark.jpg",
+    "spine_yellow.jpg"
+  ],
+  "asset_layers": 6,
+  "check": "OpenUSD stage, geometry, units, textures, bounds, and physics schema",
+  "isaac_runtime_tested": false
+}

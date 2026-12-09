@@ -1,0 +1,2616 @@
+#usda 1.0
+(
+    defaultPrim = "Bookshelf"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Xform "Bookshelf"
+{
+    def Scope "Looks"
+    {
+        def Material "Finish0"
+        {
+            token outputs:surface.connect = </Bookshelf/Looks/Finish0/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.51, 0.475, 0.37)
+                float inputs:metallic = 0.17
+                float inputs:roughness = 0.44
+                token outputs:surface
+            }
+        }
+        def Material "Finish1"
+        {
+            token outputs:surface.connect = </Bookshelf/Looks/Finish1/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.41, 0.385, 0.303)
+                float inputs:metallic = 0.17
+                float inputs:roughness = 0.44
+                token outputs:surface
+            }
+        }
+        def Material "Finish2"
+        {
+            token outputs:surface.connect = </Bookshelf/Looks/Finish2/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.073, 0.068, 0.053)
+                float inputs:metallic = 0.17
+                float inputs:roughness = 0.44
+                token outputs:surface
+            }
+        }
+    }
+    def Cube "LeftSkin" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (-0.4985, 0, 1.1)
+        double3 xformOp:scale = (0.003, 0.34, 2.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftFrontPost" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (-0.4895, -0.161, 1.1)
+        double3 xformOp:scale = (0.015, 0.018, 2.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftRearPost" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (-0.4895, 0.161, 1.1)
+        double3 xformOp:scale = (0.015, 0.018, 2.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftStandard" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.478, 0.149, 1.1)
+        double3 xformOp:scale = (0.016, 0.01, 2.18)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot00" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.03)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot01" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.055)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot02" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.08)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot03" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.105)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot04" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.13)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot05" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.155)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot06" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.18)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot07" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.205)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot08" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.23)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot09" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.255)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot10" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.28)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot11" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.305)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot12" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.33)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot13" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.355)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot14" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.38)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot15" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.405)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot16" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.43)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot17" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.455)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot18" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.48)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot19" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.505)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot20" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.53)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot21" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.555)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot22" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.58)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot23" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.605)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot24" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.63)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot25" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.655)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot26" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.68)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot27" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.705)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot28" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.73)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot29" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.755)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot30" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.78)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot31" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.805)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot32" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.83)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot33" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.855)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot34" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.88)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot35" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.905)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot36" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.93)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot37" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.955)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot38" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 0.98)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot39" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.005)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot40" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.03)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot41" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.055)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot42" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.08)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot43" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.105)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot44" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.13)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot45" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.155)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot46" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.18)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot47" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.205)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot48" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.23)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot49" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.255)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot50" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.28)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot51" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.305)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot52" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.33)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot53" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.355)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot54" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.38)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot55" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.405)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot56" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.43)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot57" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.455)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot58" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.48)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot59" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.505)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot60" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.53)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot61" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.555)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot62" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.58)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot63" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.605)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot64" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.63)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot65" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.655)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot66" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.68)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot67" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.705)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot68" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.73)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot69" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.755)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot70" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.78)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot71" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.805)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot72" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.83)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot73" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.855)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot74" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.88)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot75" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.905)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot76" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.93)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot77" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.955)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot78" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 1.98)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot79" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 2.005)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot80" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 2.03)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot81" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 2.055)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot82" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 2.08)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot83" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 2.105)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "LeftSlot84" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (-0.478, 0.14385, 2.13)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSkin" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0.4985, 0, 1.1)
+        double3 xformOp:scale = (0.003, 0.34, 2.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightFrontPost" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0.4895, -0.161, 1.1)
+        double3 xformOp:scale = (0.015, 0.018, 2.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightRearPost" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0.4895, 0.161, 1.1)
+        double3 xformOp:scale = (0.015, 0.018, 2.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightStandard" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.478, 0.149, 1.1)
+        double3 xformOp:scale = (0.016, 0.01, 2.18)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot00" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.03)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot01" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.055)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot02" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.08)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot03" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.105)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot04" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.13)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot05" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.155)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot06" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.18)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot07" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.205)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot08" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.23)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot09" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.255)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot10" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.28)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot11" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.305)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot12" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.33)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot13" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.355)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot14" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.38)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot15" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.405)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot16" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.43)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot17" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.455)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot18" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.48)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot19" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.505)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot20" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.53)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot21" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.555)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot22" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.58)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot23" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.605)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot24" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.63)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot25" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.655)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot26" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.68)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot27" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.705)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot28" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.73)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot29" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.755)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot30" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.78)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot31" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.805)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot32" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.83)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot33" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.855)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot34" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.88)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot35" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.905)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot36" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.93)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot37" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.955)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot38" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 0.98)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot39" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.005)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot40" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.03)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot41" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.055)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot42" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.08)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot43" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.105)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot44" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.13)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot45" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.155)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot46" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.18)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot47" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.205)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot48" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.23)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot49" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.255)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot50" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.28)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot51" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.305)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot52" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.33)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot53" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.355)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot54" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.38)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot55" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.405)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot56" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.43)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot57" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.455)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot58" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.48)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot59" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.505)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot60" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.53)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot61" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.555)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot62" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.58)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot63" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.605)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot64" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.63)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot65" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.655)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot66" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.68)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot67" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.705)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot68" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.73)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot69" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.755)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot70" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.78)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot71" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.805)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot72" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.83)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot73" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.855)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot74" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.88)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot75" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.905)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot76" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.93)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot77" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.955)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot78" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 1.98)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot79" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 2.005)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot80" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 2.03)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot81" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 2.055)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot82" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 2.08)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot83" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 2.105)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RightSlot84" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish2>
+        color3f[] primvars:displayColor = [(0.073, 0.068, 0.053)]
+        double3 xformOp:translate = (0.478, 0.14385, 2.13)
+        double3 xformOp:scale = (0.0048, 0.00025, 0.0098)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Plinth" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, -0.001, 0.035)
+        double3 xformOp:scale = (0.964, 0.32, 0.07)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier01_Deck" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.008, 0.0986)
+        double3 xformOp:scale = (0.964, 0.32, 0.0028)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier01_FrontRail" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1662, 0.085)
+        double3 xformOp:scale = (0.964, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier01_RearFold" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.1497, 0.085)
+        double3 xformOp:scale = (0.94, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier01_LeftLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.4865, -0.004, 0.084)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier01_RightLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.4865, -0.004, 0.084)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier02_Deck" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.008, 0.7186)
+        double3 xformOp:scale = (0.964, 0.32, 0.0028)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier02_FrontRail" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1662, 0.705)
+        double3 xformOp:scale = (0.964, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier02_RearFold" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.1497, 0.705)
+        double3 xformOp:scale = (0.94, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier02_LeftLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.4865, -0.004, 0.704)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier02_RightLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.4865, -0.004, 0.704)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier02_Bookstop" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, 0.156, 0.776)
+        double3 xformOp:scale = (0.94, 0.0035, 0.112)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier03_Deck" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.008, 1.0286)
+        double3 xformOp:scale = (0.964, 0.32, 0.0028)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier03_FrontRail" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1662, 1.015)
+        double3 xformOp:scale = (0.964, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier03_RearFold" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.1497, 1.015)
+        double3 xformOp:scale = (0.94, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier03_LeftLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.4865, -0.004, 1.014)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier03_RightLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.4865, -0.004, 1.014)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier04_Deck" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.008, 1.3386)
+        double3 xformOp:scale = (0.964, 0.32, 0.0028)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier04_FrontRail" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1662, 1.325)
+        double3 xformOp:scale = (0.964, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier04_RearFold" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.1497, 1.325)
+        double3 xformOp:scale = (0.94, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier04_LeftLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.4865, -0.004, 1.324)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier04_RightLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.4865, -0.004, 1.324)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier04_Bookstop" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, 0.156, 1.396)
+        double3 xformOp:scale = (0.94, 0.0035, 0.112)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier05_Deck" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.008, 1.6486)
+        double3 xformOp:scale = (0.964, 0.32, 0.0028)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier05_FrontRail" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1662, 1.635)
+        double3 xformOp:scale = (0.964, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier05_RearFold" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.1497, 1.635)
+        double3 xformOp:scale = (0.94, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier05_LeftLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.4865, -0.004, 1.634)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier05_RightLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.4865, -0.004, 1.634)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier06_Deck" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.008, 1.9586)
+        double3 xformOp:scale = (0.964, 0.32, 0.0028)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier06_FrontRail" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1662, 1.945)
+        double3 xformOp:scale = (0.964, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier06_RearFold" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.1497, 1.945)
+        double3 xformOp:scale = (0.94, 0.0036, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier06_LeftLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (-0.4865, -0.004, 1.944)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Tier06_RightLedger" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0.4865, -0.004, 1.944)
+        double3 xformOp:scale = (0.021, 0.3, 0.026)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Crown" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, 0, 2.1985)
+        double3 xformOp:scale = (0.964, 0.34, 0.003)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "CrownFascia" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish0>
+        color3f[] primvars:displayColor = [(0.51, 0.475, 0.37)]
+        double3 xformOp:translate = (0, -0.1675, 2.185)
+        double3 xformOp:scale = (0.964, 0.005, 0.03)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "RearHeader" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+        rel material:binding = </Bookshelf/Looks/Finish1>
+        color3f[] primvars:displayColor = [(0.41, 0.385, 0.303)]
+        double3 xformOp:translate = (0, 0.16, 2.12)
+        double3 xformOp:scale = (0.964, 0.006, 0.15)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
